@@ -1,0 +1,45 @@
+:root {
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+  background: #fff;
+  color: #111;
+}
+
+h1, h2, h3 {
+  color: #6a0dad;
+}
+
+.container {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 250px;
+  background: #fefefe;
+  border: 1px solid #ccc;
+  padding: 1rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: 1px solid #6a0dad;
+  color: #6a0dad;
+  background: #fff;
+}
+
+button.primary {
+  background: #6a0dad;
+  color: white;
+}
+
+.small {
+  font-size: 0.85rem;
+  color: #555;
+}

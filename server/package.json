@@ -1,0 +1,22 @@
+{
+  "name": "delivery-app",
+  "version": "1.0.0",
+  "description": "Delivery App - Scaffolding (profe) with auth entry page",
+  "main": "server/server.js",
+  "type": "module",
+ "scripts": {
+  "start": "node server/index.js",
+  "dev": "nodemon server/index.js"
+}
+,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

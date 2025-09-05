@@ -1,0 +1,836 @@
+{
+  "users": [
+    {
+      "id": "u-cons-1",
+      "role": "consumer",
+      "name": "Ana",
+      "password": "admin123",
+      "email": "ana@demo.com"
+    },
+    {
+      "id": "u-store-1",
+      "role": "store",
+      "name": "Admin Tienda",
+      "password": "admin123",
+      "email": "tienda@shop.com",
+      "storeId": "store-1"
+    },
+    {
+      "id": "u-rider-1",
+      "role": "rider",
+      "name": "Carlos",
+      "password": "admin123",
+      "email": "rider@courier.com"
+    },
+    {
+      "id": "u-consumer-mf6dx6lxaiyicl",
+      "role": "consumer",
+      "name": "mariana",
+      "email": "mariana@gmail.ccom",
+      "password": "123456789"
+    },
+    {
+      "id": "u-store-mf6egfwivqm46n",
+      "role": "store",
+      "name": "hellobithc",
+      "email": "hellobithc@gmail.com",
+      "password": "jajajaja",
+      "storeId": "store-mf6egfwi7p60qf"
+    },
+    {
+      "id": "u-consumer-mf6ej164vzcdg1",
+      "role": "consumer",
+      "name": "mariana",
+      "email": "mariana@gmail.com",
+      "password": "123456789"
+    },
+    {
+      "id": "u-consumer-mf6f82tk9l6hu6",
+      "role": "consumer",
+      "name": "mariana",
+      "email": "mariana@gmai.com",
+      "password": "123456789"
+    },
+    {
+      "id": "u-consumer-mf6f9lnyb99d32",
+      "role": "consumer",
+      "name": "hello",
+      "email": "hello@gmail.com",
+      "password": "11111"
+    },
+    {
+      "id": "u-consumer-mf6fd7rsg4iufu",
+      "role": "consumer",
+      "name": "hell",
+      "email": "hell@gmail.com",
+      "password": "111"
+    },
+    {
+      "id": "u-rider-mf6fndpomgpdi0",
+      "role": "rider",
+      "name": "hell",
+      "email": "hell@gmail.com",
+      "password": "111"
+    },
+    {
+      "id": "u-consumer-mf6h952pr2g6h3",
+      "role": "consumer",
+      "name": "Mari",
+      "email": "Mari@gmail.com",
+      "password": "222"
+    },
+    {
+      "id": "u-consumer-mf6hc1bwlm8whi",
+      "role": "consumer",
+      "name": "luna",
+      "email": "luna@gmail.com",
+      "password": "123123"
+    },
+    {
+      "id": "u-consumer-mf6hdjnwmtbhz7",
+      "role": "consumer",
+      "name": "lina",
+      "email": "lina@gmail.com",
+      "password": "Galvis"
+    },
+    {
+      "id": "u-store-mf6hg84mzpwipg",
+      "role": "store",
+      "name": "lina",
+      "email": "lina@gmail.com",
+      "password": "lina",
+      "storeId": "store-mf6hg84ma8v2bs"
+    },
+    {
+      "id": "u-rider-mf6hhz9in0cs9l",
+      "role": "rider",
+      "name": "lina",
+      "email": "lina@gmail.com",
+      "password": "lina"
+    },
+    {
+      "id": "u-consumer-mf6hiyfj82k3lb",
+      "role": "consumer",
+      "name": "Lina",
+      "email": "Lina@gmail.com",
+      "password": "lina"
+    },
+    {
+      "id": "u-consumer-mf6hwytv5ibinw",
+      "role": "consumer",
+      "name": "lilo",
+      "email": "lilo@gmail.com",
+      "password": "lilo"
+    },
+    {
+      "id": "u-consumer-mf6veagip41x0x",
+      "role": "consumer",
+      "name": "lala",
+      "email": "lala@tiendas.com",
+      "password": "lala"
+    },
+    {
+      "id": "u-consumer-mf6vvhio0j1h9d",
+      "role": "consumer",
+      "name": "linda",
+      "email": "linda@gmail.com",
+      "password": "linda"
+    },
+    {
+      "id": "u-store-mf6vwyqz3j41nx",
+      "role": "store",
+      "name": "Linda",
+      "email": "Linda@gmail.com",
+      "password": "linda",
+      "storeId": "store-mf6vwyqzxr5z0d"
+    },
+    {
+      "id": "u-rider-mf6vymjc85wegv",
+      "role": "rider",
+      "name": "Linda",
+      "email": "Linda@gmail.com",
+      "password": "linda"
+    },
+    {
+      "id": "u-consumer-mf6vz53q3v8v37",
+      "role": "consumer",
+      "name": "Linda",
+      "email": "Linda@gmail.com",
+      "password": "linda"
+    }
+  ],
+  "stores": [
+    {
+      "id": "store-1",
+      "name": "Tienda Central",
+      "isOpen": true,
+      "adminId": "u-store-1",
+      "products": [
+        {
+          "id": "p-1",
+          "name": "Café molido 250g",
+          "price": 18000,
+          "available": true,
+          "image": "https://picsum.photos/seed/cafe/200/140"
+        },
+        {
+          "id": "p-2",
+          "name": "Pan artesanal",
+          "price": 6500,
+          "available": true,
+          "image": "https://picsum.photos/seed/pan/200/140"
+        },
+        {
+          "id": "p-3",
+          "name": "Leche almendras",
+          "price": 12000,
+          "available": false,
+          "image": "https://picsum.photos/seed/leche/200/140"
+        },
+        {
+          "id": "p-mf5mn5v4gat8e4",
+          "name": "Chocolate",
+          "price": 3,
+          "available": true,
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "store-mf6egfwi7p60qf",
+      "name": "Gaticos de gelatina",
+      "description": "Vendemos gelatinas con figuritas lindas de gatos",
+      "isOpen": true,
+      "adminId": "u-store-mf6egfwivqm46n",
+      "products": [
+        {
+          "id": "p-mf6eickoog4vm5",
+          "name": "gato gelatinoso",
+          "price": 20000,
+          "available": true,
+          "image": "https://m.media-amazon.com/images/I/61nGLuJL2vL.jpg"
+        }
+      ]
+    },
+    {
+      "id": "store-mf6hg84ma8v2bs",
+      "name": "Delicias del parque",
+      "description": "Comida rapida caleña",
+      "isOpen": true,
+      "adminId": "u-store-mf6hg84mzpwipg",
+      "products": [
+        {
+          "id": "p-mf6hhizsrsn2cs",
+          "name": "Perro caliente",
+          "price": 5000,
+          "available": true,
+          "image": "data:image/jpeg;base64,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"
+        }
+      ]
+    },
+    {
+      "id": "store-mf6vwyqzxr5z0d",
+      "name": "Banana Tiramisu y Variedades",
+      "description": "Nos especializamos solo en tiramisu",
+      "isOpen": false,
+      "adminId": "u-store-mf6vwyqz3j41nx",
+      "products": [
+        {
+          "id": "p-mf6vy2usmgr39p",
+          "name": "Tiramisu",
+          "price": 30000,
+          "available": false,
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO52IX84vNlSrZ057ebgaIdxblx470Kt4Pfg&s"
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "o-mf5mo7j5xozt58",
+      "consumerId": "u-cons-1",
+      "storeId": "store-1",
+      "items": [
+        {
+          "productId": "p-1",
+          "name": "Café molido 250g",
+          "price": 18000,
+          "qty": 1
+        },
+        {
+          "productId": "p-2",
+          "name": "Pan artesanal",
+          "price": 6500,
+          "qty": 1
+        }
+      ],
+      "total": 24500,
+      "address": "Calle 20",
+      "paymentMethod": "cash",
+      "status": "accepted",
+      "riderId": "u-rider-1",
+      "createdAt": "2025-09-04T16:35:57.089Z"
+    },
+    {
+      "id": "o-mf6dxj1apvozxz",
+      "consumerId": "u-consumer-mf6dx6lxaiyicl",
+      "storeId": "store-1",
+      "items": [
+        {
+          "productId": "p-2",
+          "name": "Pan artesanal",
+          "price": 6500,
+          "qty": 1
+        },
+        {
+          "productId": "p-1",
+          "name": "Café molido 250g",
+          "price": 18000,
+          "qty": 1
+        }
+      ],
+      "total": 24500,
+      "address": "calle 20",
+      "paymentMethod": "card",
+      "status": "accepted",
+      "riderId": "u-rider-mf6fndpomgpdi0",
+      "createdAt": "2025-09-05T05:19:01.534Z"
+    },
+    {
+      "id": "o-mf6esnun4va7i1",
+      "consumerId": "u-consumer-mf6ej164vzcdg1",
+      "storeId": "store-mf6egfwi7p60qf",
+      "items": [
+        {
+          "productId": "p-mf6eickoog4vm5",
+          "name": "gato gelatinoso",
+          "price": 20000,
+          "qty": 1
+        }
+      ],
+      "total": 20000,
+      "address": "calle20",
+      "paymentMethod": "cash",
+      "status": "accepted",
+      "riderId": "u-rider-mf6fndpomgpdi0",
+      "createdAt": "2025-09-05T05:43:14.111Z"
+    },
+    {
+      "id": "o-mf6estbyybyzhw",
+      "consumerId": "u-consumer-mf6ej164vzcdg1",
+      "storeId": "store-1",
+      "items": [
+        {
+          "productId": "p-1",
+          "name": "Café molido 250g",
+          "price": 18000,
+          "qty": 1
+        }
+      ],
+      "total": 18000,
+      "address": "calle20",
+      "paymentMethod": "cash",
+      "status": "accepted",
+      "riderId": "u-rider-mf6hhz9in0cs9l",
+      "createdAt": "2025-09-05T05:43:21.214Z"
+    },
+    {
+      "id": "o-mf6esye5tumy8a",
+      "consumerId": "u-consumer-mf6ej164vzcdg1",
+      "storeId": "store-1",
+      "items": [
+        {
+          "productId": "p-1",
+          "name": "Café molido 250g",
+          "price": 18000,
+          "qty": 1
+        }
+      ],
+      "total": 18000,
+      "address": "calle20",
+      "paymentMethod": "cash",
+      "status": "accepted",
+      "riderId": "u-rider-mf6vymjc85wegv",
+      "createdAt": "2025-09-05T05:43:27.773Z"
+    },
+    {
+      "id": "o-mf6fg60w3ow9qn",
+      "consumerId": "u-consumer-mf6fd7rsg4iufu",
+      "storeId": "store-1",
+      "items": [
+        {
+          "productId": "p-1",
+          "name": "Café molido 250g",
+          "price": 18000,
+          "qty": 1
+        },
+        {
+          "productId": "p-2",
+          "name": "Pan artesanal",
+          "price": 6500,
+          "qty": 1
+        }
+      ],
+      "total": 24500,
+      "address": "calle 457",
+      "paymentMethod": "cash",
+      "status": "accepted",
+      "riderId": "u-rider-mf6hhz9in0cs9l",
+      "createdAt": "2025-09-05T06:01:30.752Z"
+    },
+    {
+      "id": "o-mf6g3wprq26o7w",
+      "consumerId": "u-consumer-mf6fd7rsg4iufu",
+      "storeId": "store-mf6egfwi7p60qf",
+      "items": [
+        {
+          "productId": "p-mf6eickoog4vm5",
+          "name": "gato gelatinoso",
+          "price": 20000,
+          "qty": 3
+        }
+      ],
+      "total": 60000,
+      "address": "luna y marte",
+      "paymentMethod": "card",
+      "status": "accepted",
+      "riderId": "u-rider-mf6hhz9in0cs9l",
+      "createdAt": "2025-09-05T06:19:58.431Z"
+    },
+    {
+      "id": "o-mf6hcdwb2no3m5",
+      "consumerId": "u-consumer-mf6hc1bwlm8whi",
+      "storeId": "store-mf6egfwi7p60qf",
+      "items": [
+        {
+          "productId": "p-mf6eickoog4vm5",
+          "name": "gato gelatinoso",
+          "price": 20000,
+          "qty": 1
+        }
+      ],
+      "total": 20000,
+      "address": "20 calle",
+      "paymentMethod": "nequi",
+      "status": "accepted",
+      "riderId": "u-rider-mf6hhz9in0cs9l",
+      "createdAt": "2025-09-05T06:54:33.563Z"
+    },
+    {
+      "id": "o-mf6hdvtteiamf7",
+      "consumerId": "u-consumer-mf6hdjnwmtbhz7",
+      "storeId": "store-1",
+      "items": [
+        {
+          "productId": "p-2",
+          "name": "Pan artesanal",
+          "price": 6500,
+          "qty": 1
+        },
+        {
+          "productId": "p-mf5mn5v4gat8e4",
+          "name": "Chocolate",
+          "price": 3,
+          "qty": 1
+        }
+      ],
+      "total": 6503,
+      "address": "Universidad Icesi",
+      "paymentMethod": "cash",
+      "status": "accepted",
+      "riderId": "u-rider-mf6vymjc85wegv",
+      "createdAt": "2025-09-05T06:55:43.457Z"
+    },
+    {
+      "id": "o-mf6heqmhvm5uih",
+      "consumerId": "u-consumer-mf6hdjnwmtbhz7",
+      "storeId": "store-1",
+      "items": [
+        {
+          "productId": "p-mf5mn5v4gat8e4",
+          "name": "Chocolate",
+          "price": 3,
+          "qty": 4
+        }
+      ],
+      "total": 12,
+      "address": "Pance calle 20",
+      "paymentMethod": "nequi",
+      "status": "accepted",
+      "riderId": "u-rider-mf6vymjc85wegv",
+      "createdAt": "2025-09-05T06:56:23.369Z"
+    },
+    {
+      "id": "o-mf6heu9wv1zno3",
+      "consumerId": "u-consumer-mf6hdjnwmtbhz7",
+      "storeId": "store-1",
+      "items": [
+        {
+          "productId": "p-2",
+          "name": "Pan artesanal",
+          "price": 6500,
+          "qty": 5
+        }
+      ],
+      "total": 32500,
+      "address": "Pance calle 20",
+      "paymentMethod": "nequi",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T06:56:28.100Z"
+    },
+    {
+      "id": "o-mf6hey85gppazg",
+      "consumerId": "u-consumer-mf6hdjnwmtbhz7",
+      "storeId": "store-mf6egfwi7p60qf",
+      "items": [
+        {
+          "productId": "p-mf6eickoog4vm5",
+          "name": "gato gelatinoso",
+          "price": 20000,
+          "qty": 3
+        }
+      ],
+      "total": 60000,
+      "address": "Pance calle 20",
+      "paymentMethod": "nequi",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T06:56:33.221Z"
+    },
+    {
+      "id": "o-mf6hjxq67us634",
+      "consumerId": "u-consumer-mf6hiyfj82k3lb",
+      "storeId": "store-mf6hg84ma8v2bs",
+      "items": [
+        {
+          "productId": "p-mf6hhizsrsn2cs",
+          "name": "Perro caliente",
+          "price": 5000,
+          "qty": 1
+        }
+      ],
+      "total": 5000,
+      "address": "mi casa",
+      "paymentMethod": "card",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T07:00:25.854Z"
+    },
+    {
+      "id": "o-mf6hk9ae1d29is",
+      "consumerId": "u-consumer-mf6hiyfj82k3lb",
+      "storeId": "store-1",
+      "items": [
+        {
+          "productId": "p-1",
+          "name": "Café molido 250g",
+          "price": 18000,
+          "qty": 1
+        }
+      ],
+      "total": 18000,
+      "address": "mi casa",
+      "paymentMethod": "nequi",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T07:00:40.838Z"
+    },
+    {
+      "id": "o-mf6hkdfyh8c00g",
+      "consumerId": "u-consumer-mf6hiyfj82k3lb",
+      "storeId": "store-1",
+      "items": [
+        {
+          "productId": "p-1",
+          "name": "Café molido 250g",
+          "price": 18000,
+          "qty": 1
+        }
+      ],
+      "total": 18000,
+      "address": "mi casa",
+      "paymentMethod": "nequi",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T07:00:46.222Z"
+    },
+    {
+      "id": "o-mf6hkgom51o1m1",
+      "consumerId": "u-consumer-mf6hiyfj82k3lb",
+      "storeId": "store-mf6hg84ma8v2bs",
+      "items": [
+        {
+          "productId": "p-mf6hhizsrsn2cs",
+          "name": "Perro caliente",
+          "price": 5000,
+          "qty": 1
+        }
+      ],
+      "total": 5000,
+      "address": "mi casa",
+      "paymentMethod": "nequi",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T07:00:50.422Z"
+    },
+    {
+      "id": "o-mf6hkiyp1jq64e",
+      "consumerId": "u-consumer-mf6hiyfj82k3lb",
+      "storeId": "store-mf6egfwi7p60qf",
+      "items": [
+        {
+          "productId": "p-mf6eickoog4vm5",
+          "name": "gato gelatinoso",
+          "price": 20000,
+          "qty": 1
+        }
+      ],
+      "total": 20000,
+      "address": "mi casa",
+      "paymentMethod": "nequi",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T07:00:53.377Z"
+    },
+    {
+      "id": "o-mf6hxcz87un0sy",
+      "consumerId": "u-consumer-mf6hwytv5ibinw",
+      "items": [
+        {
+          "productId": "p-1",
+          "name": "Café molido 250g",
+          "price": 18000,
+          "qty": 2,
+          "storeId": "store-1"
+        },
+        {
+          "productId": "p-mf6eickoog4vm5",
+          "name": "gato gelatinoso",
+          "price": 20000,
+          "qty": 1,
+          "storeId": "store-mf6egfwi7p60qf"
+        },
+        {
+          "productId": "p-mf6hhizsrsn2cs",
+          "name": "Perro caliente",
+          "price": 5000,
+          "qty": 1,
+          "storeId": "store-mf6hg84ma8v2bs"
+        }
+      ],
+      "total": 61000,
+      "address": "Uni",
+      "paymentMethod": "card",
+      "status": "pending",
+      "createdAt": "2025-09-05T07:10:52.148Z"
+    },
+    {
+      "id": "o-mf6hz1fl17bq5d",
+      "consumerId": "u-consumer-mf6hwytv5ibinw",
+      "items": [
+        {
+          "productId": "p-1",
+          "price": 0,
+          "qty": 1,
+          "storeId": null
+        },
+        {
+          "productId": "p-mf6eickoog4vm5",
+          "price": 0,
+          "qty": 1,
+          "storeId": null
+        },
+        {
+          "productId": "p-mf6hhizsrsn2cs",
+          "price": 0,
+          "qty": 1,
+          "storeId": null
+        }
+      ],
+      "total": 0,
+      "address": "Carrera456",
+      "paymentMethod": "card",
+      "status": "pending",
+      "createdAt": "2025-09-05T07:12:10.497Z"
+    },
+    {
+      "id": "o-mf6i0cub5azpwf",
+      "consumerId": "u-consumer-mf6hwytv5ibinw",
+      "storeId": "store-mf6hg84ma8v2bs",
+      "items": [
+        {
+          "productId": "p-mf6hhizsrsn2cs",
+          "name": "Perro caliente",
+          "price": 5000,
+          "qty": 1
+        }
+      ],
+      "total": 5000,
+      "address": "Calle 90",
+      "paymentMethod": "cash",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T07:13:11.939Z"
+    },
+    {
+      "id": "o-mf6i0ha1kkd0ix",
+      "consumerId": "u-consumer-mf6hwytv5ibinw",
+      "storeId": "store-mf6egfwi7p60qf",
+      "items": [
+        {
+          "productId": "p-mf6eickoog4vm5",
+          "name": "gato gelatinoso",
+          "price": 20000,
+          "qty": 1
+        }
+      ],
+      "total": 20000,
+      "address": "Calle 90",
+      "paymentMethod": "cash",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T07:13:17.689Z"
+    },
+    {
+      "id": "o-mf6i0kk1m0m0m7",
+      "consumerId": "u-consumer-mf6hwytv5ibinw",
+      "storeId": "store-1",
+      "items": [
+        {
+          "productId": "p-1",
+          "name": "Café molido 250g",
+          "price": 18000,
+          "qty": 1
+        }
+      ],
+      "total": 18000,
+      "address": "Calle 90",
+      "paymentMethod": "cash",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T07:13:21.937Z"
+    },
+    {
+      "id": "o-mf6i0p6o4142xh",
+      "consumerId": "u-consumer-mf6hwytv5ibinw",
+      "storeId": "store-1",
+      "items": [
+        {
+          "productId": "p-1",
+          "name": "Café molido 250g",
+          "price": 18000,
+          "qty": 1
+        },
+        {
+          "productId": "p-2",
+          "name": "Pan artesanal",
+          "price": 6500,
+          "qty": 1
+        },
+        {
+          "productId": "p-mf5mn5v4gat8e4",
+          "name": "Chocolate",
+          "price": 3,
+          "qty": 1
+        }
+      ],
+      "total": 24503,
+      "address": "Calle 90",
+      "paymentMethod": "cash",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T07:13:27.936Z"
+    },
+    {
+      "id": "o-mf6veowxojjhic",
+      "consumerId": "u-consumer-mf6veagip41x0x",
+      "storeId": "store-mf6hg84ma8v2bs",
+      "items": [
+        {
+          "productId": "p-mf6hhizsrsn2cs",
+          "name": "Perro caliente",
+          "price": 5000,
+          "qty": 1
+        }
+      ],
+      "total": 5000,
+      "address": "uni",
+      "paymentMethod": "cash",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T13:28:15.777Z"
+    },
+    {
+      "id": "o-mf6vvzllf1i021",
+      "consumerId": "u-consumer-mf6vvhio0j1h9d",
+      "items": [
+        {
+          "productId": "p-2",
+          "name": "Pan artesanal",
+          "price": 6500,
+          "qty": 1,
+          "storeId": "store-1"
+        },
+        {
+          "productId": "p-mf6eickoog4vm5",
+          "name": "gato gelatinoso",
+          "price": 20000,
+          "qty": 1,
+          "storeId": "store-mf6egfwi7p60qf"
+        },
+        {
+          "productId": "p-mf6hhizsrsn2cs",
+          "name": "Perro caliente",
+          "price": 5000,
+          "qty": 1,
+          "storeId": "store-mf6hg84ma8v2bs"
+        }
+      ],
+      "total": 31500,
+      "address": "Universidad Icesi",
+      "paymentMethod": "card",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T13:41:42.777Z"
+    },
+    {
+      "id": "o-mf6vwfwn8pxx5z",
+      "consumerId": "u-consumer-mf6vvhio0j1h9d",
+      "items": [
+        {
+          "productId": "p-2",
+          "name": "Pan artesanal",
+          "price": 6500,
+          "qty": 3,
+          "storeId": "store-1"
+        }
+      ],
+      "total": 19500,
+      "address": "Calle 20",
+      "paymentMethod": "cash",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T13:42:03.911Z"
+    },
+    {
+      "id": "o-mf6vzirtl7y713",
+      "consumerId": "u-consumer-mf6vz53q3v8v37",
+      "items": [
+        {
+          "productId": "p-mf6vy2usmgr39p",
+          "name": "Tiramisu",
+          "price": 30000,
+          "qty": 1,
+          "storeId": "store-mf6vwyqzxr5z0d"
+        }
+      ],
+      "total": 30000,
+      "address": "mi casita",
+      "paymentMethod": "card",
+      "status": "pending",
+      "riderId": null,
+      "createdAt": "2025-09-05T13:44:27.593Z"
+    }
+  ]
+}

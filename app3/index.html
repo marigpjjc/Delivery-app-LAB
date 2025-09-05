@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Repartidor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Bienvenid@ a tu ordenes</h1>
+  <p class="small">Mira las ordenes disponibles y acepta las que quieras.</p>
+  <div style="margin-bottom:0.6rem;"><button id="back">Volver a Inicio / Cerrar sesión</button></div>
+
+  <div class="container">
+    <section class="card">
+      <h2>Tu Perfil</h2>
+      <div id="me" class="small"></div>
+      <hr/>
+      <h2>Las órdenes disponibles</h2>
+      <div id="available"></div>
+    </section>
+
+    <section class="card">
+      <h2>Tus órdenes aceptadas</h2>
+      <div id="mine"></div>
+    </section>
+  </div>
+
+  <script src="index.js" type="module"></script>
+</body>
+</html>

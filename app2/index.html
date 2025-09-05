@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tienda</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Bienvenid@ a tu Tienda</h1>
+  <p class="small">Abre, cierra tu tienda, crea productos y muchos más.</p>
+  <div style="margin-bottom:0.6rem;"><button id="back">Volver a Inicio / Cerrar sesión</button></div>
+
+  <div class="container">
+    <section class="card">
+      <h2> Tu Perfil</h2>
+      <div id="me" class="small"></div>
+      <hr/>
+      <section class="card">
+  <h2>Perfil de la tienda</h2>
+  <input id="storeName" placeholder="Nombre de la tienda" />
+  <input id="storeDesc" placeholder="Descripción de la tienda" />
+  <button id="saveStore" class="primary">Guardar</button>
+</section>
+
+      <h2>Estado de la tienda</h2>
+      <div id="storeStatus"></div>
+    </section>
+
+    <section class="card">
+      <h2>Productos</h2>
+      <div class="grid">
+        <input id="pname" placeholder="Nombre del producto" />
+        <input id="pprice" type="number" placeholder="Precio" />
+        <input id="pimage" placeholder="URL imagen (opcional)" />
+        <button id="addProduct" class="primary">Crear producto</button>
+      </div>
+      <div id="products"></div>
+    </section>
+  </div>
+
+  <script src="index.js" type="module"></script>
+</body>
+</html>

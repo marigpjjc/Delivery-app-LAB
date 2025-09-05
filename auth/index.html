@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inicio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Delicias y mucho más</h1>
+  <p class="small">Inicia sesión o regístrate rápidamente (Elige tu rol para continuar)</p>
+
+  <div class="container">
+    <section class="card">
+  <h2>Iniciar sesión / Registrarse</h2>
+  <div class="grid">
+    <input id="email" placeholder="email (ej: ana@demo.com)" />
+    <input id="password" type="password" placeholder="contraseña" />
+    <select id="role">
+      <option value="consumer">Consumidor</option>
+      <option value="store">Tienda</option>
+      <option value="rider">Repartidor</option>
+    </select>
+    <button id="loginBtn" class="primary">Entrar / Registrar</button>
+    <div id="msg" class="small"></div>
+  </div>
+</section>
+
+  <script src="index.js" type="module"></script>
+</body>
+</html>

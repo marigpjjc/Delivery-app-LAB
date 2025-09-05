@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Consumidor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Bienvenid@, elige tus comidas favoritas</h1>
+  <p class="small">ELige entre los diferente productos que las tiendas tiene por ofrecerte</p>
+  <div style="margin-bottom:0.6rem;"><button id="back">Volver a Inicio / Cerrar sesión</button></div>
+
+  <div class="container">
+    <section class="card">
+      <h2>Tu Perfil</h2>
+      <div id="me" class="small"></div>
+      <hr/>
+      <h2>Tiendas</h2>
+      <div id="stores" class="list"></div>
+    </section>
+
+    <section class="card">
+      <h2>Mas acerca de la tienda</h2>
+      <div id="storeDetail"></div>
+      <hr/>
+      <h2>Carrito</h2>
+      <div id="cart"></div>
+      <div class="grid">
+        <input id="address" placeholder="Dirección de entrega" />
+        <select id="payment">
+          <option value="cash">Efectivo</option>
+          <option value="card">Tarjeta</option>
+          <option value="nequi">Nequi</option>
+        </select>
+        <button id="checkout" class="primary">Ordenar</button>
+        <div id="orderMsg" class="small"></div>
+      </div>
+      <hr/>
+      <h2>Tus órdenes</h2>
+      <div id="myOrders"></div>
+    </section>
+  </div>
+
+  <script src="index.js" type="module"></script>
+</body>
+</html>
